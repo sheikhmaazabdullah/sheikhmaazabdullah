@@ -3,7 +3,7 @@
 **Full Stack Developer · PHP / Laravel / MySQL**
 Building enterprise-grade SaaS platforms for HR, Payroll & ERP since 2023.
 
-Open to Remote Roles & Relocation to Europe — especially Germany
+Open to Remote Roles & Relocation
 
 ---
 
@@ -51,4 +51,4 @@ Learning    AI & Data Science at SMIT — Python, TensorFlow, Streamlit
 
 ---
 
-📩 Open to remote roles and relocation to Europe — especially Germany · sheikhmaazabdullah@gmail.com · Response within 24 hrs
+📩 Open to remote roles and relocation · sheikhmaazabdullah@gmail.com · Response within 24 hrs

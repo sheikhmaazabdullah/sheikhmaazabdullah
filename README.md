@@ -1,7 +1,7 @@
 # Sheikh Maaz Abdullah
 
-**Full Stack Developer · PHP / Laravel / MySQL**
-Building enterprise-grade SaaS platforms for HR, Payroll & ERP since 2023.
+**AI Product Builder & Full Stack Developer · AI & Data Science**
+Building AI products — lead generation platform, WhatsApp AI chatbot, PhysioLens — on enterprise SaaS foundations (HR, Payroll & ERP) since 2023.
 
 Open to Remote Roles & Relocation
 

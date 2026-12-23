@@ -16,7 +16,7 @@ I specialise in complex SaaS backends — multi-tenant systems that run payroll,
 - Cut payroll close time from **3 days → under 4 hours** with a custom Laravel tax/payroll engine
 - **RBAC** for Admin + Employee Self-Service portals — **300+ concurrent users** per client deployment
 - Reduced LMS admin overhead **60%** through workflow automation (AG Consultraining)
-- Building **LeadForge** — a lead-generation SaaS with browser extension (launching Nov 2026)
+- Building an **AI lead generation platform** — SaaS with browser extension (ready to launch)
 
 ---
 

@@ -16,19 +16,22 @@ I specialise in complex SaaS backends — multi-tenant systems that run payroll,
 - Cut payroll close time from **3 days → under 4 hours** with a custom Laravel tax/payroll engine
 - **RBAC** for Admin + Employee Self-Service portals — **300+ concurrent users** per client deployment
 - Reduced LMS admin overhead **60%** through workflow automation (AG Consultraining)
-- Building an **AI lead generation platform** — SaaS with browser extension (ready to launch)
+- Building an **AI lead generation platform** — React/TypeScript/Node/PostgreSQL SaaS with browser extension (ready to launch, 971 automated tests)
+- Built a **WhatsApp AI chatbot platform** that answers only from owner-approved information (126/126 tests passing)
+- Built **[PhysioLens](https://github.com/sheikhmaazabdullah/physiolens)** — webcam rPPG heart-rate, respiration and drowsiness detection (Python/OpenCV/MediaPipe), exhibited at Aptech Vision 2025
 
 ---
 
 ## Tech I Work With
 
 ```
-Backend     PHP 8.x · Laravel · CodeIgniter · RESTful APIs · MVC
-Frontend    JavaScript ES6+ · jQuery · Bootstrap 5 · HTML5/CSS3 · Angular
-Database    MySQL · MSSQL · Oracle · Query Optimisation · Schema Design
+Backend     PHP 8.x · Laravel · CodeIgniter · Node.js · RESTful APIs · MVC
+Frontend    React · TypeScript · JavaScript ES6+ · jQuery · Bootstrap 5 · HTML5/CSS3 · Angular
+Database    MySQL · PostgreSQL · MSSQL · Oracle · Query Optimisation · Schema Design
+AI          Python · TensorFlow · Streamlit · OpenCV · MediaPipe
 Also        ASP.NET Core 8 / C# · Classic ASP/VBScript
-Tools       Git · Agile/Scrum · RBAC · Multi-tenant SaaS Architecture
-Learning    AI & Data Science at SMIT — Python, TensorFlow, Streamlit
+Tools       Git · Automated Testing (1,000+ tests) · Agile/Scrum · RBAC · Multi-tenant SaaS
+Education   AI & Data Science, SMIT (completed) · Software Engineering diploma, Aptech (2026)
 ```
 
 ---
@@ -39,6 +42,7 @@ Learning    AI & Data Science at SMIT — Python, TensorFlow, Streamlit
 | --- | --- | --- |
 | [karnel-travel-guide](https://github.com/sheikhmaazabdullah/karnel-travel-guide) | ASP.NET Core 8 · EF Core · SQL Server | Multi-role travel platform (Admin/Vendor/Guider/Customer) with RBAC + Google OAuth — Aptech Project of the Month |
 | [enterprise-hrms-case-study](https://github.com/sheikhmaazabdullah/enterprise-hrms-case-study) | Documentation · Architecture | Architecture deep-dive on the 30-module HRMS SaaS I build at Softrack (no proprietary code) |
+| [physiolens](https://github.com/sheikhmaazabdullah/physiolens) | Python · OpenCV · MediaPipe | Webcam rPPG vitals — heart rate, respiration, drowsiness (PERCLOS) with signal-quality scoring |
 | [ai-crypto-predictor](https://github.com/sheikhmaazabdullah/ai-crypto-predictor) | Python · Streamlit · TensorFlow | AI-powered crypto/stock analysis and prediction app |
 | [tradingliqcal](https://github.com/sheikhmaazabdullah/tradingliqcal) | HTML · JS | Trading liquidity calculator — [live demo](https://sheikhmaazabdullah.github.io/tradingliqcal/) |
 
